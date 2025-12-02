@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>V2BOT • Cüzdan</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+<div class="wrapper">
+
+    <div class="sidebar">
+        <h2>V2BOT</h2>
+        <a href="index.html">📊 Dashboard</a>
+        <a href="details.html">📈 Coin Detay</a>
+        <a href="wallet.html" class="active">💰 Cüzdan</a>
+        <a href="history.html">📜 İşlem Geçmişi</a>
+        <a href="pump.html">🚀 Pump Radar</a>
+    </div>
+
+    <div class="main">
+        <div class="topbar">Cüzdan</div>
+
+        <div class="balance-box">
+            Toplam Bakiye: <b id="wallet_balance">Yükleniyor...</b>
+        </div>
+
+        <h3 style="margin-top:30px;">Açık Pozisyonlar</h3>
+        <div class="table-box">
+            <table>
+                <thead>
+                    <tr><th>Coin</th><th>Yön</th><th>Miktar</th><th>PnL</th></tr>
+                </thead>
+                <tbody id="positions_table"></tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+<script src="assets/js/wallet.js"></script>
+</body>
+</html>

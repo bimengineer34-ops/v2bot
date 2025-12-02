@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>V2BOT • Coin Detay</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+<div class="wrapper">
+
+    <div class="sidebar">
+        <h2>V2BOT</h2>
+        <a href="index.html">📊 Dashboard</a>
+        <a href="details.html" class="active">📈 Coin Detay</a>
+        <a href="wallet.html">💰 Cüzdan</a>
+        <a href="history.html">📜 İşlem Geçmişi</a>
+        <a href="pump.html">🚀 Pump Radar</a>
+    </div>
+
+    <div class="main">
+        <div class="topbar">Coin Detay</div>
+
+        <h2 id="coinTitle">Yükleniyor...</h2>
+
+        <div class="chart-box">
+            <canvas id="detailChart"></canvas>
+        </div>
+
+        <div class="table-box" style="margin-top:30px;">
+            <h3>⏳ Zaman Dilimleri</h3>
+            <div id="tf_box"></div>
+        </div>
+
+        <div class="table-box" style="margin-top:30px;">
+            <h3>🤖 AI Sinyal</h3>
+            <div id="ai_signal_box"></div>
+        </div>
+
+        <div class="table-box" style="margin-top:30px;">
+            <h3>🤖 AI Yorum</h3>
+            <div id="ai_comment_box" style="white-space:pre-line;"></div>
+        </div>
+
+        <div class="table-box">
+            <h3>Fiyat Bilgileri</h3>
+            <table>
+                <thead>
+                    <tr><th>Zaman</th><th>Kapanış</th></tr>
+                </thead>
+                <tbody id="prices_table"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script src="assets/js/details.js"></script>
+</body>
+</html>

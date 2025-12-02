@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>V2BOT • Dashboard</title>
+<link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+<div class="wrapper">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>V2BOT</h2>
+        <a href="index.html" class="active">📊 Dashboard</a>
+        <a href="details.html">📈 Coin Detay</a>
+        <a href="wallet.html">💰 Cüzdan</a>
+        <a href="history.html">📜 İşlem Geçmişi</a>
+        <a href="pump.html">🚀 Pump Radar</a>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+        <div class="topbar">Dashboard</div>
+
+        <h2 id="equity_text">Yükleniyor...</h2>
+
+        <!-- PRICE CARDS -->
+        <div class="cards" id="cards_box"></div>
+
+        <!-- MAIN CHART -->
+        <div class="chart-box">
+            <h3>BTC / USDT</h3>
+            <canvas id="mainChart"></canvas>
+        </div>
+
+        <!-- AI SIGNAL -->
+        <div class="table-box" style="margin-top:30px;">
+            <h3>🤖 AI Güçlü Sinyal</h3>
+            <div id="ai_signal_box" style="font-size:20px; padding:10px 0;"></div>
+        </div>
+
+        <!-- AI COMMENT -->
+        <div class="table-box" style="margin-top:30px;">
+            <h3>🤖 AI Yorum</h3>
+            <div id="ai_comment_box" style="white-space:pre-line; line-height:1.6;"></div>
+        </div>
+
+        <!-- STRONG BUYS -->
+        <div class="table-box">
+            <h3>En Güçlü Sinyaller</h3>
+            <table>
+                <thead>
+                    <tr><th>Coin</th><th>Durum</th></tr>
+                </thead>
+                <tbody id="strong_table"></tbody>
+            </table>
+        </div>
+
+        <!-- NEWS -->
+        <h3 style="margin-top:40px;">📢 Kripto Haberleri</h3>
+        <div class="news" id="news_box"></div>
+    </div>
+
+</div>
+
+<script src="./assets/js/dashboard.js"></script>
+
+</body>
+</html>

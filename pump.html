@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>V2BOT • Pump Radar</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+<div class="wrapper">
+
+    <div class="sidebar">
+        <h2>V2BOT</h2>
+        <a href="index.html">📊 Dashboard</a>
+        <a href="details.html">📈 Coin Detay</a>
+        <a href="wallet.html">💰 Cüzdan</a>
+        <a href="history.html">📜 İşlem Geçmişi</a>
+        <a href="pump.html" class="active">🚀 Pump Radar</a>
+    </div>
+
+    <div class="main">
+        <div class="topbar">Pump Radar</div>
+
+        <div class="table-box">
+            <table>
+                <thead>
+                    <tr><th>Coin</th><th>Değişim</th></tr>
+                </thead>
+                <tbody id="pump_table"></tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+<script src="assets/js/pump.js"></script>
+</body>
+</html>

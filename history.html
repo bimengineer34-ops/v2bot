@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>V2BOT • İşlem Geçmişi</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+<div class="wrapper">
+
+    <div class="sidebar">
+        <h2>V2BOT</h2>
+        <a href="index.html">📊 Dashboard</a>
+        <a href="details.html">📈 Coin Detay</a>
+        <a href="wallet.html">💰 Cüzdan</a>
+        <a class="active" href="history.html">📜 İşlem Geçmişi</a>
+        <a href="pump.html">🚀 Pump Radar</a>
+    </div>
+
+    <div class="main">
+        <div class="topbar">İşlem Geçmişi</div>
+
+        <div class="table-box">
+            <table>
+                <thead>
+                    <tr><th>Coin</th><th>Yön</th><th>Fiyat</th><th>Süre</th><th>Sonuç</th></tr>
+                </thead>
+                <tbody id="history_table"></tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+<script src="assets/js/history.js"></script>
+</body>
+</html>
